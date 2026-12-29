@@ -9,7 +9,7 @@
 - **You need to own Minecraft: Java Edition.** Players sign in with their own Microsoft account. Offline or pirated accounts are not supported.
 - **No Minecraft files are included.** Textures and sounds are read from the player's own copy of the game, or downloaded directly from Mojang's servers after the account is confirmed.
 - **Your password is only typed on Microsoft's page.** Caçamba never sees it.
-- Free.
+- Free and non-commercial.
 - Joins servers running 1.8, 1.9, 1.12, 1.20 and 26.x.
 - Creates local servers: Vanilla (1.2.5 to 26.4.1), Paper, Fabric, Horizon and Bedrock. Server programs are downloaded from their official sources.
 - In English or Portuguese: the button is in the bottom left corner of the launcher.
@@ -50,7 +50,7 @@ Please open an [issue](../../issues).
 - **Precisa ter o Minecraft Java original.** Cada pessoa entra com a própria conta Microsoft. Não há modo offline nem pirata.
 - **Não vem com arquivos do Minecraft.** Texturas e sons são lidos do seu jogo ou baixados direto da Mojang, depois de confirmar a conta.
 - **A senha só é digitada na página da Microsoft.** O Caçamba nunca vê a senha.
-- Gratuito.
+- Gratuito e sem fins comerciais.
 - Entra em servidores 1.8, 1.9, 1.12, 1.20 e 26.x.
 - Cria servidores locais: Vanilla (1.2.5 a 26.4.1), Paper, Fabric, Horizon e Bedrock. Os programas dos servidores são baixados das fontes oficiais.
 - Em inglês ou português: o botão fica no canto de baixo, à esquerda, do launcher.
