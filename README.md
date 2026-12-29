@@ -11,6 +11,7 @@
 - Joins servers running 1.8, 1.9, 1.12, 1.20 and 26.x.
 - Creates local servers: Vanilla (1.2.5 to 26.4.1), Paper, Fabric, Horizon and Bedrock. Server programs are downloaded from their official sources.
 - Supports 1.8 resource packs.
+- Hidden caves and faces turned away are skipped, so far less is drawn (since 0.8.5).
 
 ### Status
 Early testing, Linux only for now. 0.8.4 fixes attacks dealing minimum damage on 1.9+ servers, and no longer falls back to 1.8 (which showed wrong blocks) when a server does not report its version.
