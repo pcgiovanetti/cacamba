@@ -12,9 +12,28 @@
 - **No Minecraft files are included.** Textures and sounds are read from the player's own copy of the game, or downloaded directly from Mojang's servers after the account is confirmed.
 - **Your password is only typed on Microsoft's page.** Caçamba never sees it.
 - Free.
-- Joins servers running 1.8, 1.9, 1.12, 1.20 and 26.x. It looks and sounds like the latest version; files from older versions are downloaded only the first time you join one of those servers.
+- Joins servers from beta 1.7.3 to 26.4.1 ([full list](#server-versions)). Almost all of them natively, without a translator.
+- Classic (1.8) or new (26.3) textures and sounds, your choice, on any server. The first download asks whether you want only the new ones or both.
 - Creates local servers: Vanilla (1.2.5 to 26.4.1), Paper, Fabric, Horizon and Bedrock. Server programs are downloaded from their official sources.
 - In English or Portuguese: the button is in the bottom left corner of the launcher.
+
+### Server versions
+| Version | How it joins |
+|---|---|
+| 26.1 to 26.4.1 | Native |
+| 1.8 to 1.21.11 (every release) | Native |
+| 1.7.2 to 1.7.10 | Native |
+| 1.6.1 to 1.6.4 | Native |
+| 1.5 to 1.5.2 | Native |
+| 1.4.6 and 1.4.7 | Native |
+| Beta 1.7 to 1.7.3 | Native |
+| 1.0 to 1.4.5 | Through ViaProxy |
+| Beta 1.6 to 1.6.6, beta 1.8 and 1.8.1 | Through ViaProxy |
+| Bedrock (latest) | Through ViaProxy |
+
+"Native" means Caçamba speaks that version by itself, with nothing in between. For versions it doesn't speak, the launcher runs ViaProxy, a separate translator, so small differences may appear. Until Mojang approves the direct sign-in, servers that require a Microsoft account are also reached through ViaProxy, which then carries the account (and translates, on versions older than 1.7).
+
+The version is found automatically. Servers older than 1.4 don't report it: add the server to the list and pick the version under **Edit**. Most versions were tested on their original servers, in offline mode; beta 1.7.3 was tested only on a small test server.
 
 ### Install
 Get the file for your system from [Releases](../../releases).
@@ -61,9 +80,28 @@ Please open an [issue](../../issues).
 - **Não vem com arquivos do Minecraft.** Texturas e sons são lidos do seu jogo ou baixados direto da Mojang, depois de confirmar a conta.
 - **A senha só é digitada na página da Microsoft.** O Caçamba nunca vê a senha.
 - Gratuito.
-- Entra em servidores 1.8, 1.9, 1.12, 1.20 e 26.x. O visual e os sons são os da versão mais nova; os arquivos das antigas só são baixados na primeira entrada num servidor delas.
+- Entra em servidores da beta 1.7.3 à 26.4.1 ([lista completa](#versões-dos-servidores)). Quase todas são nativas, sem tradutor.
+- Texturas e sons clássicos (1.8) ou novos (26.3), você escolhe, em qualquer servidor. O primeiro download pergunta se você quer só os novos ou os dois.
 - Cria servidores locais: Vanilla (1.2.5 a 26.4.1), Paper, Fabric, Horizon e Bedrock. Os programas dos servidores são baixados das fontes oficiais.
 - Em inglês ou português: o botão fica no canto de baixo, à esquerda, do launcher.
+
+### Versões dos servidores
+| Versão | Como entra |
+|---|---|
+| 26.1 a 26.4.1 | Nativa |
+| 1.8 a 1.21.11 (todas) | Nativa |
+| 1.7.2 a 1.7.10 | Nativa |
+| 1.6.1 a 1.6.4 | Nativa |
+| 1.5 a 1.5.2 | Nativa |
+| 1.4.6 e 1.4.7 | Nativa |
+| Beta 1.7 a 1.7.3 | Nativa |
+| 1.0 a 1.4.5 | Pelo ViaProxy |
+| Beta 1.6 a 1.6.6, beta 1.8 e 1.8.1 | Pelo ViaProxy |
+| Bedrock (a mais nova) | Pelo ViaProxy |
+
+"Nativa" quer dizer que o Caçamba fala essa versão sozinho, sem nada no meio. Nas que ele não fala, o launcher abre o ViaProxy, um tradutor à parte, e pode haver pequenas diferenças. Até a Mojang aprovar a entrada direta, os servidores que exigem conta Microsoft também passam pelo ViaProxy, que leva a conta (e traduz, nas versões antes da 1.7).
+
+A versão é descoberta sozinha. Servidores antes da 1.4 não dizem qual é: adicione o servidor à lista e escolha a versão em **Editar**. A maioria das versões foi testada nos servidores originais, em modo offline; a beta 1.7.3 foi testada só num servidor pequeno de teste.
 
 ### Instalar
 Baixe o arquivo do seu sistema em [Releases](../../releases).
