@@ -2,7 +2,7 @@
 
 # Caçamba
 
-**A free, unofficial, Minecraft-compatible client and launcher for Linux, written from scratch in Rust.**
+**A free, unofficial, Minecraft-compatible client and launcher for Linux and Windows, written from scratch in Rust.**
 
 > NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
@@ -17,17 +17,23 @@
 - In English or Portuguese: the button is in the bottom left corner of the launcher.
 
 ### Install
-1. Download the `.tar.gz` from [Releases](../../releases) and extract it.
-2. Run `./instalar.sh` (no sudo needed).
-3. Open **Caçamba** from the applications menu.
+Get the file for your system from [Releases](../../releases).
 
-It needs 64-bit Linux with glibc 2.39 or newer (Debian 13, Ubuntu 24.04 or later), X11 or XWayland, and a graphics card with OpenGL 3.
+**Linux**
+1. Extract the `.tar.gz` and run `./instalar.sh` (no sudo needed).
+2. Open **Caçamba** from the applications menu.
+
+**Windows**
+1. Extract the `.zip` into a folder of yours, such as Documents.
+2. Open `cacamba.exe`. The program is not signed, so Windows may show a warning the first time.
+
+On Linux it needs 64-bit Linux with glibc 2.39 or newer (Debian 13, Ubuntu 24.04 or later), X11 or XWayland, and a graphics card with OpenGL 3. On Windows it needs 64-bit Windows 10 or 11 and OpenGL 3.
 
 ### Status
-Early testing, Linux only for now. Expect bugs, and please report them in the [issues](../../issues).
+Early testing. Every version is tested on Linux; the Windows one is new and has only been tested through Wine so far. Expect bugs, and please report them in the [issues](../../issues).
 
 ### Microsoft sign-in
-Caçamba is requesting access to the Minecraft Java services API, using the device code flow and the `XboxLive.signin` scope. It is used only to confirm that the player owns the game and to join online-mode servers. Until it is approved, sign-in goes through ViaProxy.
+Caçamba is requesting access to the Minecraft Java services API, using the device code flow and the `XboxLive.signin` scope. It is used only to confirm that the player owns the game and to join online-mode servers. The launcher already has a **Sign in with Microsoft** button. Until access is approved, it says the service isn't available, and sign-in goes through ViaProxy.
 
 ### Third-party programs
 - [ViaProxy](https://github.com/ViaVersion/ViaProxy), by the ViaVersion team, is free software under the GPLv3. Caçamba does not include it, modify it or copy its code: the launcher downloads the original program from its official page and runs it separately, for signing in and for joining versions Caçamba does not speak itself.
@@ -45,7 +51,7 @@ Please open an [issue](../../issues).
 
 # Português
 
-**Cliente e launcher gratuito e não oficial para Linux, compatível com Minecraft e escrito do zero em Rust.**
+**Cliente e launcher gratuito e não oficial para Linux e Windows, compatível com Minecraft e escrito do zero em Rust.**
 
 > NÃO É UM PRODUTO OFICIAL DO MINECRAFT. NÃO É APROVADO PELA MOJANG OU PELA MICROSOFT NEM TEM LIGAÇÃO COM ELAS.
 
@@ -60,17 +66,23 @@ Please open an [issue](../../issues).
 - Em inglês ou português: o botão fica no canto de baixo, à esquerda, do launcher.
 
 ### Instalar
-1. Baixe o `.tar.gz` em [Releases](../../releases) e extraia.
-2. Rode `./instalar.sh` (não precisa de sudo).
-3. Abra o **Caçamba** no menu de aplicativos.
+Baixe o arquivo do seu sistema em [Releases](../../releases).
 
-Precisa de Linux de 64 bits com glibc 2.39 ou mais nova (Debian 13, Ubuntu 24.04 ou mais novos), X11 ou XWayland e placa com OpenGL 3.
+**Linux**
+1. Extraia o `.tar.gz` e rode `./instalar.sh` (não precisa de sudo).
+2. Abra o **Caçamba** no menu de aplicativos.
+
+**Windows**
+1. Extraia o `.zip` numa pasta sua, como Documentos.
+2. Abra o `cacamba.exe`. O programa não é assinado, então o Windows pode mostrar um aviso na primeira vez.
+
+No Linux, precisa de Linux de 64 bits com glibc 2.39 ou mais nova (Debian 13, Ubuntu 24.04 ou mais novos), X11 ou XWayland e placa com OpenGL 3. No Windows, precisa do Windows 10 ou 11 de 64 bits e OpenGL 3.
 
 ### Situação
-Versão de teste, por enquanto só para Linux. Pode ter erros: conte o que encontrar nas [issues](../../issues).
+Versão de teste. Toda versão é testada no Linux; a de Windows é nova e até agora só foi testada pelo Wine. Pode ter erros: conte o que encontrar nas [issues](../../issues).
 
 ### Entrada com a conta Microsoft
-O Caçamba está pedindo acesso à API de serviços do Minecraft Java, com o código de dispositivo e o escopo `XboxLive.signin`. Serve só para confirmar que a pessoa tem o jogo e para entrar em servidores originais. Até a aprovação, a entrada é feita pelo ViaProxy.
+O Caçamba está pedindo acesso à API de serviços do Minecraft Java, com o código de dispositivo e o escopo `XboxLive.signin`. Serve só para confirmar que a pessoa tem o jogo e para entrar em servidores originais. O launcher já tem o botão **Entrar com a Microsoft**. Até a aprovação, ele avisa que o serviço não está disponível, e a entrada é feita pelo ViaProxy.
 
 ### Programas de terceiros
 - O [ViaProxy](https://github.com/ViaVersion/ViaProxy), da equipe do ViaVersion, é software livre sob a GPLv3. O Caçamba não inclui, não modifica e não copia o código dele: o launcher baixa o programa original da página oficial e roda separado, para entrar com a conta e nas versões que o Caçamba não fala sozinho.
