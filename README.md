@@ -9,9 +9,11 @@
 - **Your password is only typed on Microsoft's page.** Caçamba never sees it.
 - Free and non-commercial.
 - Joins servers running 1.8, 1.9, 1.12, 1.20 and 26.x.
+- Creates local servers: Vanilla (1.2.5 to 26.4.1), Paper, Fabric, Horizon and Bedrock. Server programs are downloaded from their official sources.
+- Supports 1.8 resource packs.
 
 ### Status
-Early testing, Linux only for now. Known issues in 0.8.3: on 1.9+ servers attacks deal minimum damage, and on some servers blocks look like stone.
+Early testing, Linux only for now. 0.8.4 fixes attacks dealing minimum damage on 1.9+ servers, and no longer falls back to 1.8 (which showed wrong blocks) when a server does not report its version.
 
 ### Microsoft sign-in
 Caçamba is requesting access to the Minecraft Java services API, using the device code flow and the `XboxLive.signin` scope. It is used only to confirm that the player owns the game and to join online-mode servers. Until it is approved, sign-in goes through [ViaProxy](https://github.com/ViaVersion/ViaProxy), a separate open source program that the launcher downloads.
@@ -39,6 +41,6 @@ Cliente e launcher gratuito para Linux, compatível com Minecraft e escrito do z
 
 Precisa de Linux de 64 bits com glibc 2.39 ou mais nova (Debian 13, Ubuntu 24.04 ou mais novos), X11 ou XWayland e placa com OpenGL 3.
 
-**Problemas conhecidos da 0.8.3:** em servidores 1.9 ou mais novos, o golpe sai com o dano mínimo, e em alguns deles os blocos aparecem como pedra.
+**Corrigido na 0.8.4:** o golpe com dano mínimo em servidores 1.9 ou mais novos, e a entrada como 1.8 (com blocos errados) quando o servidor não dizia a versão dele.
 
 É uma versão de teste: pode ter erros. Conte o que encontrar nas [issues](../../issues).
