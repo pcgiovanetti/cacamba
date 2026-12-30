@@ -2,19 +2,23 @@
 
 # Caçamba
 
-**A free, unofficial, Minecraft-compatible client and launcher for Linux and Windows, written from scratch in Rust.**
+**A free, unofficial, Minecraft-compatible client and launcher for Linux, Windows and Android, written from scratch in Rust.**
 
 > NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
 > **Made with AI.** The code, texts and animations were written with an artificial intelligence (Claude, by Anthropic), following the author's ideas, decisions and testing.
+
+> **Waiting for Mojang.** Caçamba has asked Mojang for access to its sign-in service and is waiting for the answer.
+> - **Android: the phone version will not work until Mojang accepts the request.** It opens, but nobody can sign in, and without an account there is no game. It is published now so it is ready on that day.
+> - **Linux and Windows work today**, signing in through ViaProxy.
 
 - **You need to own Minecraft: Java Edition.** Players sign in with their own Microsoft account. Offline or pirated accounts are not supported.
 - **No Minecraft files are included.** Textures and sounds are read from the player's own copy of the game, or downloaded directly from Mojang's servers after the account is confirmed.
 - **Your password is only typed on Microsoft's page.** Caçamba never sees it.
 - Free.
 - Joins servers from beta 1.7.3 to 26.4.1 ([full list](#server-versions)). Almost all of them natively, without a translator.
-- Classic (1.8) or new (26.3) textures and sounds, your choice, on any server. The first download asks whether you want only the new ones or both.
-- Creates local servers: Vanilla (1.2.5 to 26.4.1), Paper, Fabric, Horizon and Bedrock. Server programs are downloaded from their official sources.
+- Classic (1.8) or new (26.4) textures and sounds, your choice, on any server. The first download asks whether you want only the new ones or both.
+- Creates local servers: Vanilla (1.2.5 to 26.4.1), Paper, Fabric, Horizon and Bedrock. Server programs are downloaded from their official sources. Horizon no longer needs its own launcher installed.
 - In English or Portuguese: the button is in the bottom left corner of the launcher.
 
 ### Server versions
@@ -46,19 +50,39 @@ Get the file for your system from [Releases](../../releases).
 1. Extract the `.zip` into a folder of yours, such as Documents.
 2. Open `cacamba.exe`. The program is not signed, so Windows may show a warning the first time.
 
+**Android** (not working yet, see the notice at the top)
+
+> You can install it and look around today, but **signing in only works after Mojang approves Caçamba**. Steps 4 to 6 are for that day.
+
+1. Check the phone: 64-bit, with Android 8 or newer and OpenGL ES 3.
+2. On the phone, open [Releases](../../releases) and download the file that ends in `android-arm64.apk`.
+3. Open the downloaded file. Android asks for permission to install apps from outside the store: allow it for your browser or file manager, go back and tap **Install**. The app is not from the Play Store, so Play Protect may show a warning.
+4. Open **Caçamba**. The language button is in the top right corner. Under **Direct**, tap **Sign in with Microsoft** and type the code on Microsoft's page.
+5. Choose the textures. They are downloaded straight from Mojang, so Wi-Fi is a good idea.
+6. Tap **Play**, then **Multiplayer**, and add the server's address.
+
+**Touch controls:** the left side of the screen walks and the right side looks around. Tap to place or use, and hold to break. The buttons on the screen jump, sneak and open the inventory and the chat.
+
+**On phones** there is no ViaProxy: only the versions marked "Native" can be joined, and local servers can't be created.
+
 On Linux it needs 64-bit Linux with glibc 2.39 or newer (Debian 13, Ubuntu 24.04 or later), X11 or XWayland, and a graphics card with OpenGL 3. On Windows it needs 64-bit Windows 10 or 11 and OpenGL 3.
 
 ### Status
-Early testing. Every version is tested on Linux; the Windows one is new and has only been tested through Wine so far. Expect bugs, and please report them in the [issues](../../issues).
+Early testing. Every version is tested on Linux; the Windows one is new and has only been tested through Wine so far. The Android one was only opened on one real phone, up to the first screens: playing with it was only tested on a computer. Expect bugs, and please report them in the [issues](../../issues).
 
 ### Microsoft sign-in
-Caçamba is requesting access to the Minecraft Java services API, using the device code flow and the `XboxLive.signin` scope. It is used only to confirm that the player owns the game and to join online-mode servers. The launcher already has a **Sign in with Microsoft** button. Until access is approved, it says the service isn't available, and sign-in goes through ViaProxy.
+Caçamba is requesting access to the Minecraft Java services API, using the device code flow and the `XboxLive.signin` scope. It is used only to confirm that the player owns the game and to join online-mode servers. The launcher already has a **Sign in with Microsoft** button. The launcher checks by itself whether it is available and says so before you try. Until access is approved, sign-in goes through ViaProxy on computers, and is not possible on phones.
 
 ### Third-party programs
 - [ViaProxy](https://github.com/ViaVersion/ViaProxy), by the ViaVersion team, is free software under the GPLv3. Caçamba does not include it, modify it or copy its code: the launcher downloads the original program from its official page and runs it separately, for signing in and for joining versions Caçamba does not speak itself.
 - [Geyser](https://geysermc.org), Paper, Fabric, Horizon and the Mojang servers are also separate programs, used only if you choose them when creating a server.
 - Each one belongs to its authors and follows its own license. None of them is affiliated with or endorses Caçamba.
 - The libraries built into Caçamba are listed in [LICENCAS-TERCEIROS.txt](LICENCAS-TERCEIROS.txt).
+
+### Credits
+- Font: Pixel Operator, by Jayvee Enaguas (CC0).
+- Logo lettering: [Bungee](https://github.com/djrrb/Bungee), by The Bungee Project Authors (OFL 1.1).
+- [playit.gg](https://playit.gg) and Cloudflare Tunnel are optional, separate programs, downloaded from their official sources only if you choose to open your server to the internet.
 
 ### Privacy
 Caçamba has no server of its own and no analytics. Account data stays on the player's computer. The Ely.by skins option sends the names of players without a skin to that site, and can be turned off in More options.
@@ -70,19 +94,23 @@ Please open an [issue](../../issues).
 
 # Português
 
-**Cliente e launcher gratuito e não oficial para Linux e Windows, compatível com Minecraft e escrito do zero em Rust.**
+**Cliente e launcher gratuito e não oficial para Linux, Windows e Android, compatível com Minecraft e escrito do zero em Rust.**
 
 > NÃO É UM PRODUTO OFICIAL DO MINECRAFT. NÃO É APROVADO PELA MOJANG OU PELA MICROSOFT NEM TEM LIGAÇÃO COM ELAS.
 
 > **Feito com IA.** O código, os textos e as animações foram escritos com uma inteligência artificial (Claude, da Anthropic), seguindo as ideias, as decisões e os testes do autor.
+
+> **Esperando a Mojang.** O Caçamba pediu à Mojang acesso ao serviço de entrada dela e espera a resposta.
+> - **Android: a versão de celular não vai funcionar até o pedido ser aceito pela Mojang.** Ela abre, mas ninguém consegue entrar com a conta, e sem conta não há jogo. Está publicada desde já para estar pronta nesse dia.
+> - **Linux e Windows funcionam hoje**, com a entrada pelo ViaProxy.
 
 - **Precisa ter o Minecraft Java original.** Cada pessoa entra com a própria conta Microsoft. Não há modo offline nem pirata.
 - **Não vem com arquivos do Minecraft.** Texturas e sons são lidos do seu jogo ou baixados direto da Mojang, depois de confirmar a conta.
 - **A senha só é digitada na página da Microsoft.** O Caçamba nunca vê a senha.
 - Gratuito.
 - Entra em servidores da beta 1.7.3 à 26.4.1 ([lista completa](#versões-dos-servidores)). Quase todas são nativas, sem tradutor.
-- Texturas e sons clássicos (1.8) ou novos (26.3), você escolhe, em qualquer servidor. O primeiro download pergunta se você quer só os novos ou os dois.
-- Cria servidores locais: Vanilla (1.2.5 a 26.4.1), Paper, Fabric, Horizon e Bedrock. Os programas dos servidores são baixados das fontes oficiais.
+- Texturas e sons clássicos (1.8) ou novos (26.4), você escolhe, em qualquer servidor. O primeiro download pergunta se você quer só os novos ou os dois.
+- Cria servidores locais: Vanilla (1.2.5 a 26.4.1), Paper, Fabric, Horizon e Bedrock. Os programas dos servidores são baixados das fontes oficiais. O Horizon não precisa mais do launcher dele instalado.
 - Em inglês ou português: o botão fica no canto de baixo, à esquerda, do launcher.
 
 ### Versões dos servidores
@@ -114,19 +142,39 @@ Baixe o arquivo do seu sistema em [Releases](../../releases).
 1. Extraia o `.zip` numa pasta sua, como Documentos.
 2. Abra o `cacamba.exe`. O programa não é assinado, então o Windows pode mostrar um aviso na primeira vez.
 
+**Android** (ainda não funciona, veja o aviso no começo)
+
+> Já dá para instalar e ver como é, mas **a entrada com a conta só funciona depois que a Mojang aprovar o Caçamba**. Os passos 4 a 6 são para esse dia.
+
+1. Confira o celular: 64 bits, com Android 8 ou mais novo e OpenGL ES 3.
+2. No celular, abra [Releases](../../releases) e baixe o arquivo que termina em `android-arm64.apk`.
+3. Abra o arquivo baixado. O Android pede permissão para instalar aplicativos de fora da loja: permita para o seu navegador ou gerenciador de arquivos, volte e toque em **Instalar**. O aplicativo não é da Play Store, então o Play Protect pode mostrar um aviso.
+4. Abra o **Caçamba**. O botão de idioma fica no canto de cima, à direita. Em **Direto**, toque em **Entrar com a Microsoft** e digite o código na página da Microsoft.
+5. Escolha as texturas. Elas são baixadas direto da Mojang, então prefira o Wi-Fi.
+6. Toque em **Jogar**, depois em **Multiplayer**, e adicione o endereço do servidor.
+
+**Controles de toque:** o lado esquerdo da tela anda e o direito olha em volta. Toque para colocar ou usar, e segure para quebrar. Os botões na tela pulam, agacham e abrem o inventário e o chat.
+
+**No celular** não há ViaProxy: só dá para entrar nas versões marcadas como "Nativa", e não dá para criar servidores nele.
+
 No Linux, precisa de Linux de 64 bits com glibc 2.39 ou mais nova (Debian 13, Ubuntu 24.04 ou mais novos), X11 ou XWayland e placa com OpenGL 3. No Windows, precisa do Windows 10 ou 11 de 64 bits e OpenGL 3.
 
 ### Situação
-Versão de teste. Toda versão é testada no Linux; a de Windows é nova e até agora só foi testada pelo Wine. Pode ter erros: conte o que encontrar nas [issues](../../issues).
+Versão de teste. Toda versão é testada no Linux; a de Windows é nova e até agora só foi testada pelo Wine. A de Android só foi aberta em um celular de verdade, até as primeiras telas: jogar com ela só foi testado num computador. Pode ter erros: conte o que encontrar nas [issues](../../issues).
 
 ### Entrada com a conta Microsoft
-O Caçamba está pedindo acesso à API de serviços do Minecraft Java, com o código de dispositivo e o escopo `XboxLive.signin`. Serve só para confirmar que a pessoa tem o jogo e para entrar em servidores originais. O launcher já tem o botão **Entrar com a Microsoft**. Até a aprovação, ele avisa que o serviço não está disponível, e a entrada é feita pelo ViaProxy.
+O Caçamba está pedindo acesso à API de serviços do Minecraft Java, com o código de dispositivo e o escopo `XboxLive.signin`. Serve só para confirmar que a pessoa tem o jogo e para entrar em servidores originais. O launcher já tem o botão **Entrar com a Microsoft**. O launcher confere sozinho se já está disponível e avisa antes de você tentar. Até a aprovação, a entrada é feita pelo ViaProxy no computador, e não é possível no celular.
 
 ### Programas de terceiros
 - O [ViaProxy](https://github.com/ViaVersion/ViaProxy), da equipe do ViaVersion, é software livre sob a GPLv3. O Caçamba não inclui, não modifica e não copia o código dele: o launcher baixa o programa original da página oficial e roda separado, para entrar com a conta e nas versões que o Caçamba não fala sozinho.
 - [Geyser](https://geysermc.org), Paper, Fabric, Horizon e os servidores da Mojang também são programas separados, usados só se você escolher ao criar um servidor.
 - Cada um pertence aos seus autores e segue a própria licença. Nenhum deles tem ligação com o Caçamba nem o apoia.
 - As bibliotecas que fazem parte do Caçamba estão em [LICENCAS-TERCEIROS.txt](LICENCAS-TERCEIROS.txt).
+
+### Créditos
+- Letra: Pixel Operator, de Jayvee Enaguas (CC0).
+- Letreiro do logo: [Bungee](https://github.com/djrrb/Bungee), de The Bungee Project Authors (OFL 1.1).
+- [playit.gg](https://playit.gg) e Cloudflare Tunnel são programas separados e opcionais, baixados das fontes oficiais só se você quiser abrir o seu servidor para a internet.
 
 ### Privacidade
 O Caçamba não tem servidor próprio nem coleta dados de uso. Os dados da conta ficam no seu computador. A opção de skins do Ely.by envia a esse site os nomes de quem está sem skin, e pode ser desligada em Mais opções.
