@@ -18,7 +18,7 @@
 - Free.
 - Joins servers from beta 1.7.3 to 26.4.1 ([full list](#server-versions)). Almost all of them natively, without a translator.
 - Classic (1.8) or new (26.4) textures and sounds, your choice, on any server. The first download asks whether you want only the new ones or both.
-- Creates local servers: Vanilla (1.2.5 to 26.4.1), Paper, Fabric, Horizon and Bedrock. Server programs are downloaded from their official sources. Horizon no longer needs its own launcher installed.
+- Creates local servers: Vanilla (1.2.5 to 26.4.1), Paper, Fabric, Horizon and Bedrock. Server programs are downloaded from their official sources. Horizon (26.4.1 or 26.3) no longer needs its own launcher installed. Bedrock players can join 26.4.1 and 26.3 servers (crossplay). Creating servers only works on a computer, not on a phone.
 - In English or Portuguese: the button is in the bottom left corner of the launcher.
 
 ### Server versions
@@ -110,7 +110,7 @@ Please open an [issue](../../issues).
 - Gratuito.
 - Entra em servidores da beta 1.7.3 à 26.4.1 ([lista completa](#versões-dos-servidores)). Quase todas são nativas, sem tradutor.
 - Texturas e sons clássicos (1.8) ou novos (26.4), você escolhe, em qualquer servidor. O primeiro download pergunta se você quer só os novos ou os dois.
-- Cria servidores locais: Vanilla (1.2.5 a 26.4.1), Paper, Fabric, Horizon e Bedrock. Os programas dos servidores são baixados das fontes oficiais. O Horizon não precisa mais do launcher dele instalado.
+- Cria servidores locais: Vanilla (1.2.5 a 26.4.1), Paper, Fabric, Horizon e Bedrock. Os programas dos servidores são baixados das fontes oficiais. O Horizon (26.4.1 ou 26.3) não precisa mais do launcher dele instalado. Quem joga Bedrock pode entrar nos servidores 26.4.1 e 26.3 (crossplay). Criar servidor só funciona no computador, não no celular.
 - Em inglês ou português: o botão fica no canto de baixo, à esquerda, do launcher.
 
 ### Versões dos servidores
