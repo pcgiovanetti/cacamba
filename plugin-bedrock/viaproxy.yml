@@ -1,0 +1,5 @@
+name: CacambaBedrock
+author: Cacamba
+version: 1.0.0
+main: cacamba.bedrock.Plugin
+min-version: 3.5.1

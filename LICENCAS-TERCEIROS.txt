@@ -108,6 +108,8 @@ zip 9.10.1 - MIT - https://github.com/zip-rs/zip2
 zlib-rs 0.6.10 - Zlib - https://github.com/trifectatechfoundation/zlib-rs
 zmij 1.0.23 - MIT - https://github.com/dtolnay/zmij
 zopfli 0.8.4 - Apache-2.0 - https://github.com/zopfli-rs/zopfli
+zune-core 0.5.6 - MIT OR Apache-2.0 OR Zlib - https://github.com/etemesi254/zune-image
+zune-jpeg 0.5.19 - MIT OR Apache-2.0 OR Zlib - https://github.com/etemesi254/zune-image
 
 miniquad: cópia com pequenas mudanças do Caçamba / copy with small changes made for Caçamba.
 
@@ -115,5 +117,41 @@ Letras e desenhos / Fonts and art:
 Pixel Operator - CC0-1.0 - Jayvee Enaguas
 Bungee (só no desenho do logo / only in the logo picture) - OFL-1.1 - The Bungee Project Authors - https://github.com/djrrb/Bungee
 
+Dados e documentação / Data and documentation:
+minecraft-data (tabelas das versões / version tables) - MIT - PrismarineJS - https://github.com/PrismarineJS/minecraft-data
+azalea (documentação da conexão / connection documentation) - MIT - Copyright (c) 2022 mat - https://github.com/azalea-rs/azalea
+
 Só na versão de Android / Android version only:
 LLVM libunwind e/and compiler-rt - Apache-2.0 WITH LLVM-exception - https://llvm.org
+
+------------------------------------------------------------------------
+Animações do jogador "Mo' Bends" / "Mo' Bends" player animations
+(src/tabelas/mobends.z) - https://github.com/mobends/MoBends
+
+MIT License
+
+Copyright (c) 2017 Iwo Plaza
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------
+Plugin do ViaProxy para Bedrock / ViaProxy plugin for Bedrock (cacamba-bedrock.jar)
+Programa separado, do Caçamba, que roda dentro do ViaProxy. / Separate program, made for Caçamba, that runs inside ViaProxy.
+GPL-3.0-or-later. Código-fonte e licença / source code and license:
+https://github.com/pcgiovanetti/cacamba/tree/main/plugin-bedrock

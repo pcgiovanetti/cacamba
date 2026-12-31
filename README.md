@@ -33,9 +33,11 @@
 | Beta 1.7 to 1.7.3 | Native |
 | 1.0 to 1.4.5 | Through ViaProxy |
 | Beta 1.6 to 1.6.6, beta 1.8 and 1.8.1 | Through ViaProxy |
-| Bedrock (latest) | Through ViaProxy |
+| Bedrock (latest) | Through ViaProxy, **incomplete** (see below) |
 
 "Native" means Caçamba speaks that version by itself, with nothing in between. For versions it doesn't speak, the launcher runs ViaProxy, a separate translator, so small differences may appear. If you sign in through ViaProxy instead of directly, servers that require a Microsoft account are also reached through it.
+
+**Bedrock is not fully playable yet.** Missing: enchanting, anvil, villager trades, grindstone, smithing table, stonecutter, loom, cartography table, beacon, horse inventory, steering boats and horses, XP orbs, maps, writing books, and crafting fireworks or dyed leather.
 
 The version is found automatically. Servers older than 1.4 don't report it: add the server to the list and pick the version under **Edit**. Most versions were tested on their original servers, in offline mode; beta 1.7.3 was tested only on a small test server.
 
@@ -75,20 +77,26 @@ Caçamba uses the Minecraft Java services API, with the device code flow and the
 
 ### Third-party programs
 - [ViaProxy](https://github.com/ViaVersion/ViaProxy), by the ViaVersion team, is free software under the GPLv3. Caçamba does not include it, modify it or copy its code: the launcher downloads the original program from its official page and runs it separately, for signing in and for joining versions Caçamba does not speak itself.
+- For Bedrock inventories, Caçamba installs its own small ViaProxy plugin, which runs inside ViaProxy and is GPLv3: [source code and license](plugin-bedrock).
 - [Geyser](https://geysermc.org), Paper, Fabric, Horizon and the Mojang servers are also separate programs, used only if you choose them when creating a server.
 - Each one belongs to its authors and follows its own license. None of them is affiliated with or endorses Caçamba.
 - The libraries built into Caçamba are listed in [LICENCAS-TERCEIROS.txt](LICENCAS-TERCEIROS.txt).
-
-### Credits
-- Font: Pixel Operator, by Jayvee Enaguas (CC0).
-- Logo lettering: [Bungee](https://github.com/djrrb/Bungee), by The Bungee Project Authors (OFL 1.1).
-- [playit.gg](https://playit.gg) and Cloudflare Tunnel are optional, separate programs, downloaded from their official sources only if you choose to open your server to the internet.
 
 ### Privacy
 Caçamba has no server of its own and no analytics. Account data stays on the player's computer. The Ely.by skins option sends the names of players without a skin to that site, and can be turned off in More options.
 
 ### Contact
 Please open an [issue](../../issues).
+
+### Credits
+Things made by other people that Caçamba uses. Thank you!
+- Font: Pixel Operator, by Jayvee Enaguas (CC0).
+- Optional "Mo' Bends" player animations: data from [Mo' Bends](https://github.com/mobends/MoBends), by Iwo Plaza (MIT).
+- Logo lettering: [Bungee](https://github.com/djrrb/Bungee), by The Bungee Project Authors (OFL 1.1).
+- [playit.gg](https://playit.gg) and Cloudflare Tunnel are optional, separate programs, downloaded from their official sources only if you choose to open your server to the internet.
+- Version tables: [minecraft-data](https://github.com/PrismarineJS/minecraft-data), by PrismarineJS (MIT).
+- Connection documentation: [azalea](https://github.com/azalea-rs/azalea), by mat (MIT).
+- Rust libraries and full license texts: [LICENCAS-TERCEIROS.txt](LICENCAS-TERCEIROS.txt).
 
 ---
 
@@ -125,9 +133,11 @@ Please open an [issue](../../issues).
 | Beta 1.7 a 1.7.3 | Nativa |
 | 1.0 a 1.4.5 | Pelo ViaProxy |
 | Beta 1.6 a 1.6.6, beta 1.8 e 1.8.1 | Pelo ViaProxy |
-| Bedrock (a mais nova) | Pelo ViaProxy |
+| Bedrock (a mais nova) | Pelo ViaProxy, **incompleta** (veja abaixo) |
 
 "Nativa" quer dizer que o Caçamba fala essa versão sozinho, sem nada no meio. Nas que ele não fala, o launcher abre o ViaProxy, um tradutor à parte, e pode haver pequenas diferenças. Se você entrar pelo ViaProxy em vez da entrada direta, os servidores que exigem conta Microsoft também passam por ele.
+
+**O Bedrock ainda não está completo.** Falta: encantar, bigorna, troca com aldeões, rebolo, mesa de ferraria, cortador de pedra, tear, mesa de cartografia, sinalizador, inventário do cavalo, dirigir barco e cavalo, orbes de XP, mapas, escrever livros e fabricar fogos ou couro tingido.
 
 A versão é descoberta sozinha. Servidores antes da 1.4 não dizem qual é: adicione o servidor à lista e escolha a versão em **Editar**. A maioria das versões foi testada nos servidores originais, em modo offline; a beta 1.7.3 foi testada só num servidor pequeno de teste.
 
@@ -167,17 +177,23 @@ O Caçamba usa a API de serviços do Minecraft Java, com o código de dispositiv
 
 ### Programas de terceiros
 - O [ViaProxy](https://github.com/ViaVersion/ViaProxy), da equipe do ViaVersion, é software livre sob a GPLv3. O Caçamba não inclui, não modifica e não copia o código dele: o launcher baixa o programa original da página oficial e roda separado, para entrar com a conta e nas versões que o Caçamba não fala sozinho.
+- Para os inventários do Bedrock, o Caçamba instala um plugin próprio do ViaProxy, que roda dentro dele e é GPLv3: [código e licença](plugin-bedrock).
 - [Geyser](https://geysermc.org), Paper, Fabric, Horizon e os servidores da Mojang também são programas separados, usados só se você escolher ao criar um servidor.
 - Cada um pertence aos seus autores e segue a própria licença. Nenhum deles tem ligação com o Caçamba nem o apoia.
 - As bibliotecas que fazem parte do Caçamba estão em [LICENCAS-TERCEIROS.txt](LICENCAS-TERCEIROS.txt).
-
-### Créditos
-- Letra: Pixel Operator, de Jayvee Enaguas (CC0).
-- Letreiro do logo: [Bungee](https://github.com/djrrb/Bungee), de The Bungee Project Authors (OFL 1.1).
-- [playit.gg](https://playit.gg) e Cloudflare Tunnel são programas separados e opcionais, baixados das fontes oficiais só se você quiser abrir o seu servidor para a internet.
 
 ### Privacidade
 O Caçamba não tem servidor próprio nem coleta dados de uso. Os dados da conta ficam no seu computador. A opção de skins do Ely.by envia a esse site os nomes de quem está sem skin, e pode ser desligada em Mais opções.
 
 ### Contato
 Abra uma [issue](../../issues).
+
+### Créditos
+Coisas feitas por outras pessoas que o Caçamba usa. Obrigado!
+- Letra: Pixel Operator, de Jayvee Enaguas (CC0).
+- Animações opcionais "Mo' Bends": dados do [Mo' Bends](https://github.com/mobends/MoBends), de Iwo Plaza (MIT).
+- Letreiro do logo: [Bungee](https://github.com/djrrb/Bungee), de The Bungee Project Authors (OFL 1.1).
+- [playit.gg](https://playit.gg) e Cloudflare Tunnel são programas separados e opcionais, baixados das fontes oficiais só se você quiser abrir o seu servidor para a internet.
+- Tabelas das versões: [minecraft-data](https://github.com/PrismarineJS/minecraft-data), do PrismarineJS (MIT).
+- Documentação da conexão: [azalea](https://github.com/azalea-rs/azalea), de mat (MIT).
+- Bibliotecas em Rust e textos completos das licenças: [LICENCAS-TERCEIROS.txt](LICENCAS-TERCEIROS.txt).
