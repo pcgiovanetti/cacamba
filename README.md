@@ -8,9 +8,9 @@
 
 > **Made with AI.** The code, texts and animations were written with an artificial intelligence (Claude, by Anthropic), following the author's ideas, decisions and testing.
 
-> **Waiting for Mojang.** Caçamba has asked Mojang for access to its sign-in service and is waiting for the answer.
-> - **Android: the phone version will not work until Mojang accepts the request.** It opens, but nobody can sign in, and without an account there is no game. It is published now so it is ready on that day.
-> - **Linux and Windows work today**, signing in through ViaProxy.
+> **Signing in with Microsoft works.** Mojang has given Caçamba access to its sign-in service, so you can sign in directly in the launcher.
+> - **Android:** the direct sign-in was tested on a computer, not yet on a phone.
+> - **Linux and Windows:** signing in through ViaProxy is still there as a second option.
 
 - **You need to own Minecraft: Java Edition.** Players sign in with their own Microsoft account. Offline or pirated accounts are not supported.
 - **No Minecraft files are included.** Textures and sounds are read from the player's own copy of the game, or downloaded directly from Mojang's servers after the account is confirmed.
@@ -35,7 +35,7 @@
 | Beta 1.6 to 1.6.6, beta 1.8 and 1.8.1 | Through ViaProxy |
 | Bedrock (latest) | Through ViaProxy |
 
-"Native" means Caçamba speaks that version by itself, with nothing in between. For versions it doesn't speak, the launcher runs ViaProxy, a separate translator, so small differences may appear. Until Mojang approves the direct sign-in, servers that require a Microsoft account are also reached through ViaProxy, which then carries the account (and translates, on versions older than 1.7).
+"Native" means Caçamba speaks that version by itself, with nothing in between. For versions it doesn't speak, the launcher runs ViaProxy, a separate translator, so small differences may appear. If you sign in through ViaProxy instead of directly, servers that require a Microsoft account are also reached through it.
 
 The version is found automatically. Servers older than 1.4 don't report it: add the server to the list and pick the version under **Edit**. Most versions were tested on their original servers, in offline mode; beta 1.7.3 was tested only on a small test server.
 
@@ -50,9 +50,9 @@ Get the file for your system from [Releases](../../releases).
 1. Extract the `.zip` into a folder of yours, such as Documents.
 2. Open `cacamba.exe`. The program is not signed, so Windows may show a warning the first time.
 
-**Android** (not working yet, see the notice at the top)
+**Android**
 
-> You can install it and look around today, but **signing in only works after Mojang approves Caçamba**. Steps 4 to 6 are for that day.
+> The direct sign-in has not been tested on a phone yet. If it fails, please open an issue with the message shown.
 
 1. Check the phone: 64-bit, with Android 8 or newer and OpenGL ES 3.
 2. On the phone, open [Releases](../../releases) and download the file that ends in `android-arm64.apk`.
@@ -71,7 +71,7 @@ On Linux it needs 64-bit Linux with glibc 2.39 or newer (Debian 13, Ubuntu 24.04
 Early testing. Every version is tested on Linux; the Windows one is new and has only been tested through Wine so far. The Android one was only opened on one real phone, up to the first screens: playing with it was only tested on a computer. Expect bugs, and please report them in the [issues](../../issues).
 
 ### Microsoft sign-in
-Caçamba is requesting access to the Minecraft Java services API, using the device code flow and the `XboxLive.signin` scope. It is used only to confirm that the player owns the game and to join online-mode servers. The launcher already has a **Sign in with Microsoft** button. The launcher checks by itself whether it is available and says so before you try. Until access is approved, sign-in goes through ViaProxy on computers, and is not possible on phones.
+Caçamba uses the Minecraft Java services API, with the device code flow and the `XboxLive.signin` scope. It is used only to confirm that the player owns the game and to join online-mode servers. Use the **Sign in with Microsoft** button in the launcher. On computers, signing in through ViaProxy is also possible.
 
 ### Third-party programs
 - [ViaProxy](https://github.com/ViaVersion/ViaProxy), by the ViaVersion team, is free software under the GPLv3. Caçamba does not include it, modify it or copy its code: the launcher downloads the original program from its official page and runs it separately, for signing in and for joining versions Caçamba does not speak itself.
@@ -100,9 +100,9 @@ Please open an [issue](../../issues).
 
 > **Feito com IA.** O código, os textos e as animações foram escritos com uma inteligência artificial (Claude, da Anthropic), seguindo as ideias, as decisões e os testes do autor.
 
-> **Esperando a Mojang.** O Caçamba pediu à Mojang acesso ao serviço de entrada dela e espera a resposta.
-> - **Android: a versão de celular não vai funcionar até o pedido ser aceito pela Mojang.** Ela abre, mas ninguém consegue entrar com a conta, e sem conta não há jogo. Está publicada desde já para estar pronta nesse dia.
-> - **Linux e Windows funcionam hoje**, com a entrada pelo ViaProxy.
+> **A entrada com a Microsoft funciona.** A Mojang liberou para o Caçamba o serviço de entrada dela, então dá para entrar com a conta direto no launcher.
+> - **Android:** a entrada direta foi testada no computador, ainda não num celular.
+> - **Linux e Windows:** a entrada pelo ViaProxy continua lá como segunda opção.
 
 - **Precisa ter o Minecraft Java original.** Cada pessoa entra com a própria conta Microsoft. Não há modo offline nem pirata.
 - **Não vem com arquivos do Minecraft.** Texturas e sons são lidos do seu jogo ou baixados direto da Mojang, depois de confirmar a conta.
@@ -127,7 +127,7 @@ Please open an [issue](../../issues).
 | Beta 1.6 a 1.6.6, beta 1.8 e 1.8.1 | Pelo ViaProxy |
 | Bedrock (a mais nova) | Pelo ViaProxy |
 
-"Nativa" quer dizer que o Caçamba fala essa versão sozinho, sem nada no meio. Nas que ele não fala, o launcher abre o ViaProxy, um tradutor à parte, e pode haver pequenas diferenças. Até a Mojang aprovar a entrada direta, os servidores que exigem conta Microsoft também passam pelo ViaProxy, que leva a conta (e traduz, nas versões antes da 1.7).
+"Nativa" quer dizer que o Caçamba fala essa versão sozinho, sem nada no meio. Nas que ele não fala, o launcher abre o ViaProxy, um tradutor à parte, e pode haver pequenas diferenças. Se você entrar pelo ViaProxy em vez da entrada direta, os servidores que exigem conta Microsoft também passam por ele.
 
 A versão é descoberta sozinha. Servidores antes da 1.4 não dizem qual é: adicione o servidor à lista e escolha a versão em **Editar**. A maioria das versões foi testada nos servidores originais, em modo offline; a beta 1.7.3 foi testada só num servidor pequeno de teste.
 
@@ -142,9 +142,9 @@ Baixe o arquivo do seu sistema em [Releases](../../releases).
 1. Extraia o `.zip` numa pasta sua, como Documentos.
 2. Abra o `cacamba.exe`. O programa não é assinado, então o Windows pode mostrar um aviso na primeira vez.
 
-**Android** (ainda não funciona, veja o aviso no começo)
+**Android**
 
-> Já dá para instalar e ver como é, mas **a entrada com a conta só funciona depois que a Mojang aprovar o Caçamba**. Os passos 4 a 6 são para esse dia.
+> A entrada direta ainda não foi testada num celular. Se falhar, abra uma issue com a mensagem que aparecer.
 
 1. Confira o celular: 64 bits, com Android 8 ou mais novo e OpenGL ES 3.
 2. No celular, abra [Releases](../../releases) e baixe o arquivo que termina em `android-arm64.apk`.
@@ -163,7 +163,7 @@ No Linux, precisa de Linux de 64 bits com glibc 2.39 ou mais nova (Debian 13, Ub
 Versão de teste. Toda versão é testada no Linux; a de Windows é nova e até agora só foi testada pelo Wine. A de Android só foi aberta em um celular de verdade, até as primeiras telas: jogar com ela só foi testado num computador. Pode ter erros: conte o que encontrar nas [issues](../../issues).
 
 ### Entrada com a conta Microsoft
-O Caçamba está pedindo acesso à API de serviços do Minecraft Java, com o código de dispositivo e o escopo `XboxLive.signin`. Serve só para confirmar que a pessoa tem o jogo e para entrar em servidores originais. O launcher já tem o botão **Entrar com a Microsoft**. O launcher confere sozinho se já está disponível e avisa antes de você tentar. Até a aprovação, a entrada é feita pelo ViaProxy no computador, e não é possível no celular.
+O Caçamba usa a API de serviços do Minecraft Java, com o código de dispositivo e o escopo `XboxLive.signin`. Serve só para confirmar que a pessoa tem o jogo e para entrar em servidores originais. Use o botão **Entrar com a Microsoft** do launcher. No computador, também dá para entrar pelo ViaProxy.
 
 ### Programas de terceiros
 - O [ViaProxy](https://github.com/ViaVersion/ViaProxy), da equipe do ViaVersion, é software livre sob a GPLv3. O Caçamba não inclui, não modifica e não copia o código dele: o launcher baixa o programa original da página oficial e roda separado, para entrar com a conta e nas versões que o Caçamba não fala sozinho.
