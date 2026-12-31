@@ -1,4 +1,4 @@
-O Caçamba usa estas bibliotecas de código aberto / Third-party open source libraries:
+O Bucket Launcher usa estas bibliotecas de código aberto / Third-party open source libraries:
 
 adler2 2.0.1 - 0BSD OR MIT OR Apache-2.0 - https://github.com/oyvindln/adler2
 aes 0.9.4 - MIT OR Apache-2.0 - https://github.com/RustCrypto/block-ciphers
@@ -111,7 +111,7 @@ zopfli 0.8.4 - Apache-2.0 - https://github.com/zopfli-rs/zopfli
 zune-core 0.5.6 - MIT OR Apache-2.0 OR Zlib - https://github.com/etemesi254/zune-image
 zune-jpeg 0.5.19 - MIT OR Apache-2.0 OR Zlib - https://github.com/etemesi254/zune-image
 
-miniquad: cópia com pequenas mudanças do Caçamba / copy with small changes made for Caçamba.
+miniquad: cópia com pequenas mudanças do Bucket Launcher / copy with small changes made for Bucket Launcher.
 
 Letras e desenhos / Fonts and art:
 Pixel Operator - CC0-1.0 - Jayvee Enaguas
@@ -152,6 +152,6 @@ SOFTWARE.
 
 ------------------------------------------------------------------------
 Plugin do ViaProxy para Bedrock / ViaProxy plugin for Bedrock (cacamba-bedrock.jar)
-Programa separado, do Caçamba, que roda dentro do ViaProxy. / Separate program, made for Caçamba, that runs inside ViaProxy.
+Programa separado, do Bucket Launcher, que roda dentro do ViaProxy. / Separate program, made for Bucket Launcher, that runs inside ViaProxy.
 GPL-3.0-or-later. Código-fonte e licença / source code and license:
-https://github.com/pcgiovanetti/cacamba/tree/main/plugin-bedrock
+https://github.com/pcgiovanetti/bucket-launcher/tree/main/plugin-bedrock

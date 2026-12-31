@@ -1,8 +1,8 @@
 # cacamba-bedrock
 
-ViaProxy plugin that translates inventory and container clicks for Bedrock servers. It runs inside ViaProxy, separately from Caçamba, and uses ViaBedrock's classes. License: GPL-3.0-or-later (see [LICENSE](LICENSE)).
+ViaProxy plugin that translates inventory and container clicks for Bedrock servers. It runs inside ViaProxy, separately from Bucket Launcher, and uses ViaBedrock's classes. License: GPL-3.0-or-later (see [LICENSE](LICENSE)).
 
-Plugin do ViaProxy que traduz os cliques no inventário e nos baús para servidores Bedrock. Roda dentro do ViaProxy, separado do Caçamba, e usa as classes do ViaBedrock. Licença: GPL-3.0-or-later.
+Plugin do ViaProxy que traduz os cliques no inventário e nos baús para servidores Bedrock. Roda dentro do ViaProxy, separado do Bucket Launcher, e usa as classes do ViaBedrock. Licença: GPL-3.0-or-later.
 
 Build / compilar (JDK 17+, ViaProxy 3.5.1):
 
