@@ -2,7 +2,7 @@
 
 # Bucket Launcher
 
-**Every version in one bucket.** Formerly called Caçamba.
+**Every version in one bucket.**
 
 **A free, unofficial, Minecraft-compatible client and launcher for Linux, Windows and Android, written from scratch in Rust.**
 
@@ -104,7 +104,7 @@ Things made by other people that Bucket Launcher uses. Thank you!
 
 # Português
 
-**Todas as versões num balde só.** Antes se chamava Caçamba.
+**Todas as versões num balde só.**
 
 **Cliente e launcher gratuito e não oficial para Linux, Windows e Android, compatível com Minecraft e escrito do zero em Rust.**
 
